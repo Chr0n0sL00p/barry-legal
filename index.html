@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barry — Comunidad de Rescate de Mascotas</title>
+  <style>
+    :root { --bg:#FDF8F2; --card:#FFFFFF; --text:#1C1917; --sub:#6E6259; --accent:#E85D4A; --forest:#2D6A4F; --amber:#F4A261; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); min-height:100vh; display:flex; align-items:center; justify-content:center; padding:20px; }
+    .card { max-width:540px; width:100%; background:var(--card); border-radius:28px; padding:40px 32px; box-shadow:0 16px 40px rgba(28,25,23,.08); text-align:center; }
+    .badge { width:72px; height:72px; border-radius:50%; background:linear-gradient(135deg,var(--accent),var(--amber)); color:#fff; font-size:34px; display:inline-flex; align-items:center; justify-content:center; margin-bottom:16px; }
+    h1 { margin:0 0 8px; font-size:2rem; color:var(--text); }
+    p { color:var(--sub); line-height:1.6; margin:0 0 28px; }
+    .links { display:flex; flex-direction:column; gap:12px; }
+    a.btn { display:block; padding:14px 20px; border-radius:16px; text-decoration:none; font-weight:700; transition:transform .15s; }
+    a.primary { background:var(--forest); color:#fff; }
+    a.secondary { background:#F6F0E8; color:var(--text); }
+    a.btn:hover { transform:translateY(-1px); }
+    .foot { margin-top:24px; font-size:.82rem; color:var(--sub); }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge">🐾</div>
+    <h1>Barry</h1>
+    <p>Red comunitaria para encontrar mascotas perdidas, gestionar su Carnet Digital y protegerlas con collares NFC.</p>
+    <div class="links">
+      <a class="btn primary" href="privacy.html">Política de Privacidad</a>
+      <a class="btn secondary" href="terms.html">Términos y Condiciones de Uso</a>
+    </div>
+    <div class="foot">Desarrollado por Abraham Grundt · Chile</div>
+  </div>
+</body>
+</html>
